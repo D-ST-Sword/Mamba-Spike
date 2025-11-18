@@ -7,6 +7,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import numpy as np
+import math
 from einops import rearrange, repeat
 import snntorch as snn
 from snntorch import surrogate
@@ -157,9 +158,6 @@ class SelectiveSSM(nn.Module):
         y = y + u * D
         
         return y
-
-
-import math
 
 
 class MambaBlock(nn.Module):
